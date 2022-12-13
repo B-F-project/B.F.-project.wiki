@@ -1,24 +1,22 @@
-## **1. Introduction**
-> Applications that break down language barriers for deaf
+application that get the speech by the mic and make the text by STT.
+then show the result by the sign language video
 
+## SplashActivity
+the first activity that user meet when he or she turn on the application.
 
-[Introduction Video(YOUTUBE)](https://www.youtube.com/watch?v=wDGVZBWaSlU)
+## MainActivity(STT)
+STT library is in this Activity. the user meet this after the splash activity and be required to push the button and say something
+that user want to translate in Korean sign language.
 
-## **2. Features**
-> Convert real-time voice to sign language video
+## Kkma(NLP)
+Kkma library(NLP model made by the Seoul Nation University) is in this activity. this activity will analyze the sentence
+and check the component by the grammar then remove the postposition.
 
+## TranslationActivity
+user will watch the result video(sign language) in this activity.
+result is consist of two hands and one full body.
 
-## **3. Flow of Project(Application)**
-> voice data > text data(STT) > sign language word order text data(NLP) > generate pose video(CNN, GAN) > generate 3D sign language video(GAN)
-
-## **4. Technology used in the project(To be added)**
-* STT
-* NLP
-* OpenPose(CNN)
-* GAN
-
-## **5. Contributor**
-> 강성연
-> 신은지
-> 유소연
-> 이민아
+## firebase
+this application use the firebase as a server.
+so the app can request the video to firebase.
+the key is integer which is the index of the word table(which is matching with the firebase storage's word number)
