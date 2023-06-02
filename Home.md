@@ -1,18 +1,20 @@
-# Watch demo Video
+## Watch demo Video
 
-# Introduction
+## Introduction
 
-# Getting Started
+## Getting Started
 
-# Directory
+## Directory
 
-# DataBase and DataSource
+## DataBase and DataSource
+DataBase: Real-time Firebase
+DataSource: [AI hub](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=103)
 
-# Model Documentation
+## Model Documentation
 
-# FAQ
+## FAQ
 
-# Resources
+## Resources
 
 
 application that get the speech by the mic and make the text by STT.
