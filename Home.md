@@ -1,3 +1,20 @@
+# Watch demo Video
+
+# Introduction
+
+# Getting Started
+
+# Directory
+
+# DataBase and DataSource
+
+# Model Documentation
+
+# FAQ
+
+# Resources
+
+
 application that get the speech by the mic and make the text by STT.
 then show the result by the sign language video
 
