@@ -10,8 +10,8 @@ Barrier free application for deaf is an Android application developed in Kotlin 
 To use the barrier-free application for the hearing impaired, download and install it on your Android device through Android Studio. Once installed, launch the application and follow the on-screen instructions to use it, referring to the guide videos as needed.
 
 ## Directory
-**B.F.-project/**
 ```
+**B.F.-project/**
 .
 ├── app
 │   ├── build.gradle
