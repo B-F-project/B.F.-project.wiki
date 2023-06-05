@@ -1,0 +1,28 @@
+## Watch demo Video
+
+## Introduction
+Barrier free application for deaf is an Android application developed in Kotlin that aims to provide a user-friendly and accessible platform for individuals with hearing impairments. The application utilizes various technologies such as **Speech-to-Text (STT)** and **Natural Language Processing (NLP)** to enhance communication and improve accessibility for deaf users.
+
+## Getting Started
+To use the barrier-free application for the hearing impaired, download and install it on your Android device through Android Studio. Once installed, launch the application and follow the on-screen instructions to use it, referring to the guide videos as needed.
+
+## Directory
+
+## DataBase and DataSource
+DataBase: Real-time Firebase
+A barrier-free application for the deaf utilizes a real-time Firebase database to store and retrieve sign language video data.
+<br>
+DataSource: [AI hub](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=103)
+
+## Model Documentation
+Barrier-free applications for the hearing impaired incorporate the following models
+
+Speech-to-text (STT): The application uses the Google Speech-to-Text (STT) model to convert spoken language to written text. Google STT uses advanced machine learning algorithms to accurately convert speech to text in real time.
+
+Natural language processing (NLP): The application uses Kkma morphological tokenization and lematization models for natural language processing. These models analyze transcribed text and break it down into its component parts, such as words and grammatical structures. This analysis allows the application to improve the accuracy of the video output.
+
+## FAQ
+Q. How accurate is the speech-to-text transcription?
+A. The accuracy of the speech-to-text transcription depends on various factors such as the quality of the audio input, background noise, and the clarity of the speaker's speech. While the application utilizes advanced speech recognition algorithms, it is important to note that some inaccuracies may occur, especially in challenging audio environments.
+
+## Resources
