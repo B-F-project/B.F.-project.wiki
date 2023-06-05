@@ -11,33 +11,38 @@ To use the barrier-free application for the hearing impaired, download and insta
 
 ## Directory
 **B.F.-project/**
-- app/
-  - src/
-    - main/
-      - java/
-        - com/
-          - b_f_project/
-            - activities/
-              - MainActivity.java
-              - SomeOtherActivity.java
-            - adapters/
-              - CustomAdapter.java
-            - models/
-              - DataModel.java
-      - res/
-        - layout/
-          - activity_main.xml
-          - some_layout.xml
-      - AndroidManifest.xml
-      - build.gradle
-- README.md
-- .gitignore
-- LICENSE
-- build.gradle
-- gradle.properties
-- gradlew
-- gradlew.bat
-- settings.gradle
+'''
+.
+├── app
+│   ├── build.gradle
+│   ├── proguard-rules.pro
+│   └── src
+│       ├── androidTest
+│       │   └── java
+│       ├── main
+│       │   ├── assets
+│       │   ├── java
+│       │   │   └── com
+│       │   │       └── example
+│       │   │           └── bfproject
+│       │   │               ├── activities
+│       │   │               ├── adapters
+│       │   │               ├── models
+│       │   │               └── utilities
+│       │   └── res
+│       │       ├── drawable
+│       │       ├── layout
+│       │       ├── mipmap-anydpi-v26
+│       │       ├── mipmap-hdpi
+│       │       ├── mipmap-mdpi
+│       │       ├── mipmap-xhdpi
+│       │       ├── mipmap-xxhdpi
+│       │       └── values
+│       └── test
+│           └── java
+└── build.gradle
+'''
+
 
 ## DataBase and DataSource
 DataBase: Real-time Firebase
