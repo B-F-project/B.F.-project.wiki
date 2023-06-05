@@ -11,7 +11,7 @@ To use the barrier-free application for the hearing impaired, download and insta
 
 ## Directory
 ```
-**B.F.-project/**
+B.F.-project/
 .
 ├── app
 │   ├── build.gradle
