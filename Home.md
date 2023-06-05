@@ -47,6 +47,7 @@ B.F.-project/
 DataBase: Real-time Firebase
 A barrier-free application for the deaf utilizes a real-time Firebase database to store and retrieve sign language video data.
 <br>
+<br>
 DataSource: [AI hub](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=103)
 
 ## Model Documentation
@@ -58,6 +59,13 @@ Natural language processing (NLP): The application uses Kkma morphological token
 
 ## FAQ
 Q. How accurate is the speech-to-text transcription?
+<br>
 A. The accuracy of the speech-to-text transcription depends on various factors such as the quality of the audio input, background noise, and the clarity of the speaker's speech. While the application utilizes advanced speech recognition algorithms, it is important to note that some inaccuracies may occur, especially in challenging audio environments.
+
+<br>
+<br>
+Q.
+<br>
+A.
 
 ## Resources
