@@ -2,8 +2,11 @@
 
 ## Contributor
 202035301 Seongyeon Kang
+<br>
 202035353 Soyeon You
-2019
+<br>
+2019     Mina Lee
+<br>
 202035346 Eunji Shin
 
 ## Watch demo Video
