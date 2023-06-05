@@ -1,4 +1,5 @@
 ## Watch demo Video
+https://www.youtube.com/watch?v=dgLG6T18XZI&feature=youtu.be
 
 ## Introduction
 Barrier free application for deaf is an Android application developed in Kotlin that aims to provide a user-friendly and accessible platform for individuals with hearing impairments. The application utilizes various technologies such as **Speech-to-Text (STT)** and **Natural Language Processing (NLP)** to enhance communication and improve accessibility for deaf users.
