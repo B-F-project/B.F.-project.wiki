@@ -67,14 +67,11 @@ Speech-to-text (STT): The application uses the Google Speech-to-Text (STT) model
 Natural language processing (NLP): The application uses Kkma morphological tokenization and lematization models for natural language processing. These models analyze transcribed text and break it down into its component parts, such as words and grammatical structures. This analysis allows the application to improve the accuracy of the video output.
 
 ## UI/UX & Features
-home view
-<img width="476" alt="스크린샷 2023-06-05 오후 8 27 58" src="https://github.com/B-F-project/B.F.-project/assets/71324520/2d79ef19-f6bf-466d-bc46-5773f815f085">
+<img width="979" alt="스크린샷 2023-06-05 오후 8 39 02" src="https://github.com/B-F-project/B.F.-project/assets/71324520/5e27f3bd-ef22-49c1-b9fc-7f649248abe5">
 
-translation view
-<img width="777" alt="스크린샷 2023-06-05 오후 8 28 10" src="https://github.com/B-F-project/B.F.-project/assets/71324520/1ab66313-9b99-4ecd-8196-2a251106c10f">
+<img width="979" alt="스크린샷 2023-06-05 오후 8 39 12" src="https://github.com/B-F-project/B.F.-project/assets/71324520/3aaef963-2a1d-4bd9-92f8-91b4ced4bc2f">
 
-result view
-<img width="793" alt="스크린샷 2023-06-05 오후 8 28 25" src="https://github.com/B-F-project/B.F.-project/assets/71324520/4f7023b6-24e4-4227-90e3-30956c4fcae4">
+<img width="979" alt="스크린샷 2023-06-05 오후 8 39 12" src="https://github.com/B-F-project/B.F.-project/assets/71324520/98309a2a-34f8-4ae4-ae7f-c32672403a98">
 
 ## FAQ
 Q. How accurate is the speech-to-text transcription?
