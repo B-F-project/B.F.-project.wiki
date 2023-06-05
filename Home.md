@@ -66,8 +66,12 @@ Speech-to-text (STT): The application uses the Google Speech-to-Text (STT) model
 
 Natural language processing (NLP): The application uses Kkma morphological tokenization and lematization models for natural language processing. These models analyze transcribed text and break it down into its component parts, such as words and grammatical structures. This analysis allows the application to improve the accuracy of the video output.
 
-## Features
+## UI/UX & Features
+![](https://github.com/B-F-project/B.F.-project/issues/15#issue-1741576859)
 
+![](https://github.com/B-F-project/B.F.-project/issues/16#issue-1741577250)
+
+![](https://github.com/B-F-project/B.F.-project/issues/17#issue-1741577595)
 
 ## FAQ
 Q. How accurate is the speech-to-text transcription?
