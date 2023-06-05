@@ -11,7 +11,7 @@ To use the barrier-free application for the hearing impaired, download and insta
 
 ## Directory
 **B.F.-project/**
-'''
+```
 .
 ├── app
 │   ├── build.gradle
@@ -41,8 +41,7 @@ To use the barrier-free application for the hearing impaired, download and insta
 │       └── test
 │           └── java
 └── build.gradle
-'''
-
+```
 
 ## DataBase and DataSource
 DataBase: Real-time Firebase
