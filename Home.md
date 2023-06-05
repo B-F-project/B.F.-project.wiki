@@ -5,7 +5,7 @@
 <br>
 202035353 Soyeon You
 <br>
-2019     Mina Lee
+201934240     Mina Lee
 <br>
 202035346 Eunji Shin
 
