@@ -73,16 +73,7 @@ Natural language processing (NLP): The application uses Kkma morphological token
 
 <img width="979" alt="스크린샷 2023-06-05 오후 8 39 12" src="https://github.com/B-F-project/B.F.-project/assets/71324520/98309a2a-34f8-4ae4-ae7f-c32672403a98">
 
-## FAQ
-Q. How accurate is the speech-to-text transcription?
-<br>
-A. The accuracy of the speech-to-text transcription depends on various factors such as the quality of the audio input, background noise, and the clarity of the speaker's speech. While the application utilizes advanced speech recognition algorithms, it is important to note that some inaccuracies may occur, especially in challenging audio environments.
-
-<br>
-<br>
-Q.
-<br>
-A.
+<img width="979" alt="스크린샷 2023-06-05 오후 8 44 46" src="https://github.com/B-F-project/B.F.-project/assets/71324520/4e56a77a-6b7a-49e2-89db-271b3f2a26ac">
 
 ## Resources
 [Kkma library] http://kkma.snu.ac.kr/documents/
