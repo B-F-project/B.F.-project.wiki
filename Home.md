@@ -1,5 +1,11 @@
 # Barrier free application for deaf
 
+## Contributor
+202035301 Seongyeon Kang
+202035353 Soyeon You
+2019
+202035346 Eunji Shin
+
 ## Watch demo Video
 https://www.youtube.com/watch?v=dgLG6T18XZI&feature=youtu.be
 
