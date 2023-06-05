@@ -10,34 +10,34 @@ Barrier free application for deaf is an Android application developed in Kotlin 
 To use the barrier-free application for the hearing impaired, download and install it on your Android device through Android Studio. Once installed, launch the application and follow the on-screen instructions to use it, referring to the guide videos as needed.
 
 ## Directory
-B.F.-project/
-├── app/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/
-│   │   │   │   ├── com/
-│   │   │   │   │   ├── b_f_project/
-│   │   │   │   │   │   ├── activities/
-│   │   │   │   │   │   │   ├── MainActivity.java
-│   │   │   │   │   │   │   ├── SomeOtherActivity.java
-│   │   │   │   │   │   ├── adapters/
-│   │   │   │   │   │   │   ├── CustomAdapter.java
-│   │   │   │   │   │   ├── models/
-│   │   │   │   │   │   │   ├── DataModel.java
-│   │   │   ├── res/
-│   │   │   │   ├── layout/
-│   │   │   │   │   ├── activity_main.xml
-│   │   │   │   │   ├── some_layout.xml
-│   │   │   ├── AndroidManifest.xml
-│   │   │   ├── build.gradle
-├── README.md
-├── .gitignore
-├── LICENSE
-├── build.gradle
-├── gradle.properties
-├── gradlew
-├── gradlew.bat
-├── settings.gradle
+**B.F.-project/**
+- app/
+  - src/
+    - main/
+      - java/
+        - com/
+          - b_f_project/
+            - activities/
+              - MainActivity.java
+              - SomeOtherActivity.java
+            - adapters/
+              - CustomAdapter.java
+            - models/
+              - DataModel.java
+      - res/
+        - layout/
+          - activity_main.xml
+          - some_layout.xml
+      - AndroidManifest.xml
+      - build.gradle
+- README.md
+- .gitignore
+- LICENSE
+- build.gradle
+- gradle.properties
+- gradlew
+- gradlew.bat
+- settings.gradle
 
 ## DataBase and DataSource
 DataBase: Real-time Firebase
