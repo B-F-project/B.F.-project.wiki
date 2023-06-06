@@ -5,7 +5,7 @@
 <br>
 202035353 Soyeon You
 <br>
-201934240     Mina Lee
+201934240 Mina Lee
 <br>
 202035346 Eunji Shin
 
@@ -58,6 +58,10 @@ A barrier-free application for the deaf utilizes a real-time Firebase database t
 <br>
 <br>
 DataSource: [AI hub](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=103)
+<br>
+<br>
+Backend(using Firebase): 
+The backend architecture keeps video data seamlessly in Firebase storage to increase response speed and quality.
 
 ## Model Documentation
 Barrier-free applications for the hearing impaired incorporate the following models
@@ -65,6 +69,26 @@ Barrier-free applications for the hearing impaired incorporate the following mod
 Speech-to-text (STT): The application uses the Google Speech-to-Text (STT) model to convert spoken language to written text. Google STT uses advanced machine learning algorithms to accurately convert speech to text in real time.
 
 Natural language processing (NLP): The application uses Kkma morphological tokenization and lematization models for natural language processing. These models analyze transcribed text and break it down into its component parts, such as words and grammatical structures. This analysis allows the application to improve the accuracy of the video output.
+
+## Flow Chart
+Technical Flow
+<br>
+<img width="1148" alt="image" src="https://github.com/B-F-project/B.F.-project/assets/71324520/79902d6e-1d44-4ce2-915e-d49854d5fbfd">
+
+<br>
+<br>
+Data Preprocessing
+<img width="1718" alt="image" src="https://github.com/B-F-project/B.F.-project/assets/71324520/2a97b1c3-cffc-409e-ac24-358909c0403b">
+
+<br>
+<br>
+NLP Model Flow
+![image](https://github.com/B-F-project/B.F.-project/assets/71324520/5aa95315-f873-46ca-a240-de9b9c8c04d6)
+
+<br>
+<br>
+Cost Function
+<img width="1676" alt="image" src="https://github.com/B-F-project/B.F.-project/assets/71324520/1a246818-c629-4399-aaa9-a231d28e3bd4">
 
 ## UI/UX & Features
 <img width="979" alt="스크린샷 2023-06-05 오후 8 38 49" src="https://github.com/B-F-project/B.F.-project/assets/71324520/5580ba39-deb9-4c32-a7f1-812646d9260c">
