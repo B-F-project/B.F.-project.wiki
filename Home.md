@@ -94,7 +94,7 @@ Natural language processing (NLP): The application uses Kkma morphological token
 
 <img width="979" alt="스크린샷 2023-06-05 오후 8 39 12" src="https://github.com/B-F-project/B.F.-project/assets/71324520/98309a2a-34f8-4ae4-ae7f-c32672403a98">
 
-<img width="979" alt="스크린샷 2023-06-05 오후 8 44 46" src="https://github.com/B-F-project/B.F.-project/assets/71324520/4e56a77a-6b7a-49e2-89db-271b3f2a26ac">
+<img width="979" alt="스크린샷 2023-06-07 오후 2 20 42" src="https://github.com/B-F-project/B.F.-project/assets/71324520/c4abefc3-7d6b-486e-9194-fab249da3903">
 
 ## Resources
 [Kkma library] http://kkma.snu.ac.kr/documents/
